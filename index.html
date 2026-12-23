@@ -97,9 +97,9 @@
   --white: #ffffff;
   --off-white: #F8F7F4;
   --black: #111110;
-  --gray: #6B6860;
+  --gray: #524F48;
   --gray-light: #E4E2DC;
-  --gray-mid: #9B9890;
+  --gray-mid: #5A574F;
   --logo: 'Cormorant Garamond', Georgia, serif;
   --serif: 'DM Sans', system-ui, sans-serif;
   --sans: 'DM Sans', system-ui, sans-serif;
@@ -147,7 +147,7 @@ nav {
 .hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .hero-overlay { display: none; }
 .hero-inner { display: flex; flex-direction: column; justify-content: flex-end; padding: 60px 40px 30% 56px; background: var(--white); position: relative; overflow: hidden; animation: sunriseBody 70s linear infinite; }
-.hero-inner::before { content: ''; position: absolute; inset: 0; background: url('../olive print.webp') center center / cover no-repeat; opacity: 0.13; pointer-events: none; }
+.hero-inner::before { content: ''; position: absolute; inset: 0; background: url('../img/olive-print.webp') center center / cover no-repeat; opacity: 0.13; pointer-events: none; }
 .hero-location { font-family: var(--sans); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gray-mid); margin-bottom: 20px; }
 .hero h1 { font-family: var(--logo); font-size: clamp(52px, 5.5vw, 90px); font-weight: 400; line-height: 0.92; letter-spacing: 0.04em; color: var(--black); }
 .hero h1 em { font-style: italic; }
@@ -241,7 +241,6 @@ nav {
 .tips-grid { }
 .tip-item { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--gray-light); align-items: start; }
 @media (max-width: 600px) { .tip-item { grid-template-columns: 48px 1fr; gap: 16px; } }
-@media (max-width: 640px) { .tips-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; } }
 .tip-num { font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; color: var(--gray-mid); padding-top: 4px; }
 .tip-title { font-family: var(--sans); font-size: 18px; font-weight: 300; letter-spacing: -0.01em; margin-bottom: 8px; }
 .tip-body { font-family: var(--sans); font-size: 13px; color: var(--gray); line-height: 1.75; }
@@ -288,7 +287,7 @@ nav {
 @media (max-width: 768px) { .reviews-grid { grid-template-columns: 1fr; gap: 2px; } }
 .review-item { padding: 32px; background: rgba(255,255,255,0.05); }
 .review-text { font-family: var(--sans); font-size: 14px; font-weight: 300; font-style: normal; color: rgba(255,255,255,0.82); line-height: 1.85; margin-bottom: 20px; }
-.review-author { font-family: var(--sans); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+.review-author { font-family: var(--sans); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.65); }
 
 /* ── BOOK CTA ── */
 .book-section { max-width: 680px; margin: 0 auto; padding: 96px 40px; text-align: center; }
@@ -330,9 +329,9 @@ footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 48px 
 .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
 .footer-brand { font-size: 18px; color: rgba(255,255,255,0.82); }
 .footer-links { display: flex; gap: 24px; }
-.footer-links a { font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); text-decoration: none; transition: color 0.2s; }
+.footer-links a { font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s; }
 .footer-links a:hover { color: rgba(255,255,255,0.8); }
-.footer-copy { font-family: var(--sans); font-size: 10px; color: rgba(255,255,255,0.2); }
+.footer-copy { font-family: var(--sans); font-size: 10px; color: rgba(255,255,255,0.6); }
 @media (max-width: 600px) { footer { padding: 36px 24px; } .footer-inner { flex-direction: column; align-items: flex-start; } }
 
 /* ── LANGUAGE ── */
@@ -346,6 +345,7 @@ body:not(.lang-es) .btn-book-nav.en { display: inline-block; }
 body.lang-es .btn-book-nav.es { display: inline-block; }
 body:not(.lang-es) .btn-book-nav.es { display: none; }
 body.lang-es .btn-book-nav.en { display: none; }
+@media (max-width: 480px) { nav { padding: 0 18px; } .nav-right { gap: 10px; } .btn-book-nav { padding: 8px 12px; letter-spacing: 0.06em; white-space: nowrap; } .lang-btn { padding: 5px 8px; } }
 
 /* ── SUNRISE BACKGROUND ── */
 @keyframes sunriseBody {
@@ -393,6 +393,9 @@ nav { animation: sunriseNav 70s linear infinite; }
 .rates-section { animation: sunriseAlt 70s linear infinite; }
 .services-section { animation: sunriseAlt 70s linear infinite; }
 
+/* keep the parallax photos inside the page width */
+.two-up, .four-up, .rates-img { overflow: hidden; }
+
 /* ── REVEAL ── */
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.visible { opacity: 1; transform: none; }
@@ -420,7 +423,7 @@ nav { animation: sunriseNav 70s linear infinite; }
     <a href="#book" class="btn-book-nav en">Book Now</a>
     <a href="#book" class="btn-book-nav es">Reservar</a>
   </div>
-  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  <button class="hamburger" aria-label="Menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
@@ -442,7 +445,7 @@ nav { animation: sunriseNav 70s linear infinite; }
     <h1 class="es wordmark">Quinta<br><em>Sierras</em></h1>
   </div>
   <div class="hero-img">
-    <img src="../house-dusk.avif" alt="Quinta Sierras at dusk — steel-frame windows glowing over the valley">
+    <img src="../house-dusk.avif" width="720" height="960" fetchpriority="high" alt="Quinta Sierras at dusk — steel-frame windows glowing over the valley">
   </div>
 </div>
 
@@ -523,8 +526,8 @@ nav { animation: sunriseNav 70s linear infinite; }
 
 <!-- SIDE-BY-SIDE: exterior + interior, edge to edge, no crop -->
 <div class="img-scale-wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:0;">
-  <img src="../house-exterior.jpg" alt="House and pool exterior" style="width:100%;height:auto;display:block;">
-  <img src="../living-room-stove.avif" alt="Open-plan living room with wood stove at golden hour" style="width:100%;height:auto;display:block;">
+  <img src="../img/house-exterior-1200.webp" srcset="../img/house-exterior-480.webp 480w, ../img/house-exterior-800.webp 800w, ../img/house-exterior-1200.webp 1200w" sizes="(max-width: 640px) 100vw, 50vw" width="1200" height="1600" loading="lazy" decoding="async" alt="House and pool exterior" style="width:100%;height:auto;display:block;">
+  <img src="../living-room-stove.avif" width="720" height="960" loading="lazy" decoding="async" alt="Open-plan living room with wood stove at golden hour" style="width:100%;height:auto;display:block;">
 </div>
 
 <!-- POOL EDITORIAL -->
@@ -545,13 +548,13 @@ nav { animation: sunriseNav 70s linear infinite; }
 
 <!-- POOL TWO-UP -->
 <div class="two-up">
-  <img src="../IMG-20250605-WA0030.jpg" alt="Pool and valley view through the pergola at golden hour">
-  <img src="../PXL_20250316_133446486.jpg" alt="Pool edge with panoramic valley view">
+  <img src="../img/img-20250605-wa0030-1200.webp" srcset="../img/img-20250605-wa0030-480.webp 480w, ../img/img-20250605-wa0030-800.webp 800w, ../img/img-20250605-wa0030-1200.webp 1200w" sizes="(max-width: 640px) 100vw, 50vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Pool and valley view through the pergola at golden hour">
+  <img src="../img/pxl-20250316-133446486-1200.webp" srcset="../img/pxl-20250316-133446486-480.webp 480w, ../img/pxl-20250316-133446486-800.webp 800w, ../img/pxl-20250316-133446486-1200.webp 1200w, ../img/pxl-20250316-133446486-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Pool edge with panoramic valley view">
 </div>
 <div style="height:3px;"></div>
 <div class="two-up">
-  <img src="../PXL_20250126_191449901.jpg" alt="Pool with loungers and native garden">
-  <img src="../PXL_20250627_165851963.jpg" alt="Outdoor rain shower on the terrace">
+  <img src="../img/pxl-20250126-191449901-1200.webp" srcset="../img/pxl-20250126-191449901-480.webp 480w, ../img/pxl-20250126-191449901-800.webp 800w, ../img/pxl-20250126-191449901-1200.webp 1200w, ../img/pxl-20250126-191449901-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Pool with loungers and native garden">
+  <img src="../img/pxl-20250627-165851963-1200.webp" srcset="../img/pxl-20250627-165851963-480.webp 480w, ../img/pxl-20250627-165851963-800.webp 800w, ../img/pxl-20250627-165851963-1200.webp 1200w, ../img/pxl-20250627-165851963-1600.webp 1600w" sizes="(max-width: 640px) 100vw, 50vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Outdoor rain shower on the terrace">
 </div>
 
 <!-- PULL QUOTE -->
@@ -585,7 +588,7 @@ nav { animation: sunriseNav 70s linear infinite; }
 </div>
 
 <!-- FULL-WIDTH IMAGE -->
-<div class="img-scale-wrap"><img src="../PXL_20251216_112250440.jpg" alt="Garden and pool with native forest and valley views" class="full-img-hero"></div>
+<div class="img-scale-wrap"><img src="../img/pxl-20251216-112250440-1200.webp" srcset="../img/pxl-20251216-112250440-480.webp 480w, ../img/pxl-20251216-112250440-800.webp 800w, ../img/pxl-20251216-112250440-1200.webp 1200w, ../img/pxl-20251216-112250440-1600.webp 1600w" sizes="100vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Garden and pool with native forest and valley views" class="full-img-hero"></div>
 
 <!-- TIPS -->
 <div class="tips-section">
@@ -648,10 +651,10 @@ nav { animation: sunriseNav 70s linear infinite; }
 
 <!-- ROOMS STRIP -->
 <div class="four-up">
-  <img src="../airbnb-bedroom1.jpg" alt="Bedroom 1 — king bed">
-  <img src="../airbnb-bedroom2.jpg" alt="Bedroom 2 — double bed">
-  <img src="../airbnb-bathroom.jpg" alt="Bathroom with antique clawfoot bathtub">
-  <img src="../woodstove.jpg" alt="Wood stove interior">
+  <img src="../img/airbnb-bedroom1-720.webp" srcset="../img/airbnb-bedroom1-480.webp 480w, ../img/airbnb-bedroom1-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bedroom 1 — king bed">
+  <img src="../img/airbnb-bedroom2-720.webp" srcset="../img/airbnb-bedroom2-480.webp 480w, ../img/airbnb-bedroom2-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bedroom 2 — double bed">
+  <img src="../img/airbnb-bathroom-720.webp" srcset="../img/airbnb-bathroom-480.webp 480w, ../img/airbnb-bathroom-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bathroom with antique clawfoot bathtub">
+  <img src="../img/woodstove-1200.webp" srcset="../img/woodstove-480.webp 480w, ../img/woodstove-800.webp 800w, ../img/woodstove-1200.webp 1200w, ../img/woodstove-1600.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="2340" height="3466" loading="lazy" decoding="async" alt="Wood stove interior">
 </div>
 
 <!-- LOCATION / NEARBY -->
@@ -666,7 +669,7 @@ nav { animation: sunriseNav 70s linear infinite; }
   </div>
   <div class="nearby-grid reveal">
     <div class="nearby-card">
-      <img src="../carlos-paz.jpg" alt="Villa Carlos Paz lake">
+      <img src="../img/carlos-paz-387.webp" srcset="../img/carlos-paz-387.webp 387w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="387" height="516" loading="lazy" decoding="async" alt="Villa Carlos Paz lake">
       <div class="nearby-num">01</div>
       <div class="nearby-dist">20 min</div>
       <div class="nearby-name">Carlos Paz</div>
@@ -674,7 +677,7 @@ nav { animation: sunriseNav 70s linear infinite; }
       <p class="nearby-desc es">La ciudad más animada de las Sierras — restaurantes, lago, vida nocturna y todos los servicios.</p>
     </div>
     <div class="nearby-card">
-      <img src="../Cordoba-Argentine.jpg" alt="Córdoba city">
+      <img src="../img/cordoba-argentine-800.webp" srcset="../img/cordoba-argentine-480.webp 480w, ../img/cordoba-argentine-800.webp 800w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="800" height="449" loading="lazy" decoding="async" alt="Córdoba city">
       <div class="nearby-num">02</div>
       <div class="nearby-dist">30 min</div>
       <div class="nearby-name en">Córdoba City & Airport</div>
@@ -683,7 +686,7 @@ nav { animation: sunriseNav 70s linear infinite; }
       <p class="nearby-desc es">La segunda ciudad de Argentina — gastronomía, museos y el bohemio Barrio Güemes. Aeropuerto internacional también a 30 min.</p>
     </div>
     <div class="nearby-card">
-      <img src="../alta-gracia.jpg" alt="Alta Gracia Jesuit estancia">
+      <img src="../img/alta-gracia-1140.webp" srcset="../img/alta-gracia-480.webp 480w, ../img/alta-gracia-800.webp 800w, ../img/alta-gracia-1140.webp 1140w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="1140" height="599" loading="lazy" decoding="async" alt="Alta Gracia Jesuit estancia">
       <div class="nearby-num">03</div>
       <div class="nearby-dist">40 min</div>
       <div class="nearby-name">Alta Gracia</div>
@@ -691,7 +694,7 @@ nav { animation: sunriseNav 70s linear infinite; }
       <p class="nearby-desc es">Estancia jesuítica Patrimonio de la Humanidad UNESCO y una de las ciudades coloniales más bellas de Argentina.</p>
     </div>
     <div class="nearby-card">
-      <img src="../san-clemente-river.jpg" alt="San Clemente river">
+      <img src="../img/san-clemente-river-955.webp" srcset="../img/san-clemente-river-480.webp 480w, ../img/san-clemente-river-800.webp 800w, ../img/san-clemente-river-955.webp 955w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="955" height="955" loading="lazy" decoding="async" alt="San Clemente river">
       <div class="nearby-num">04</div>
       <div class="nearby-dist">40 min</div>
       <div class="nearby-name">San Clemente</div>
@@ -724,7 +727,7 @@ nav { animation: sunriseNav 70s linear infinite; }
       </div>
     </div>
     <div class="rates-img">
-      <img src="../PXL_20251203_133016307.jpg" alt="View through steel-frame windows to the terrace and valley">
+      <img src="../img/pxl-20251203-133016307-1200.webp" srcset="../img/pxl-20251203-133016307-480.webp 480w, ../img/pxl-20251203-133016307-800.webp 800w, ../img/pxl-20251203-133016307-1200.webp 1200w, ../img/pxl-20251203-133016307-1600.webp 1600w" sizes="(max-width: 768px) 100vw, 560px" width="1600" height="2133" loading="lazy" decoding="async" alt="View through steel-frame windows to the terrace and valley">
     </div>
   </div>
 </div>
@@ -770,29 +773,29 @@ nav { animation: sunriseNav 70s linear infinite; }
     <h2 class="section-title es">Los <em>espacios</em></h2>
   </div>
   <div class="gallery-grid">
-    <div class="gallery-cell"><img src="../house-dusk.avif" alt="House at dusk — glowing steel-frame windows"></div>
-    <div class="gallery-cell"><img src="../house-exterior.jpg" alt="House and pool exterior"></div>
-    <div class="gallery-cell"><img src="../house-overview.jpg" alt="House, pool and valley view"></div>
-    <div class="gallery-cell"><img src="../airbnb-aerial.jpg" alt="Aerial view of house and pool"></div>
-    <div class="gallery-cell"><img src="../living-room-stove.avif" alt="Open-plan living area at golden hour"></div>
-    <div class="gallery-cell"><img src="../PXL_20250409_190232782.jpg" alt="Living room with wood stove"></div>
-    <div class="gallery-cell"><img src="../PXL_20251203_133016307.jpg" alt="Steel-frame windows to terrace and valley"></div>
-    <div class="gallery-cell"><img src="../PXL_20251216_112250440.jpg" alt="Garden and pool with valley views"></div>
-    <div class="gallery-cell"><img src="../PXL_20250627_165946938.jpg" alt="Quincho outdoor living area"></div>
-    <div class="gallery-cell"><img src="../PXL_20250320_175830160.jpg" alt="Quincho terrace with stone floor"></div>
-    <div class="gallery-cell"><img src="../PXL_20231112_233014294.jpg" alt="Interior at night — fireplace"></div>
-    <div class="gallery-cell"><img src="../still-life.jpg" alt="Kitchen still life with valley view"></div>
-    <div class="gallery-cell"><img src="../IMG-20250605-WA0030.jpg" alt="Pool view through the pergola at golden hour"></div>
-    <div class="gallery-cell"><img src="../PXL_20250316_133446486.jpg" alt="Pool edge with panoramic valley view"></div>
-    <div class="gallery-cell"><img src="../PXL_20250627_165851963.jpg" alt="Outdoor rain shower on the terrace"></div>
-    <div class="gallery-cell"><img src="../tree-allee.jpg" alt="Tree-lined entrance road"></div>
+    <div class="gallery-cell"><img src="../house-dusk.avif" width="720" height="960" loading="lazy" decoding="async" alt="House at dusk — glowing steel-frame windows"></div>
+    <div class="gallery-cell"><img src="../img/house-exterior-1200.webp" srcset="../img/house-exterior-480.webp 480w, ../img/house-exterior-800.webp 800w, ../img/house-exterior-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="House and pool exterior"></div>
+    <div class="gallery-cell"><img src="../img/house-overview-1200.webp" srcset="../img/house-overview-480.webp 480w, ../img/house-overview-800.webp 800w, ../img/house-overview-1200.webp 1200w, ../img/house-overview-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="House, pool and valley view"></div>
+    <div class="gallery-cell"><img src="../img/airbnb-aerial-1200.webp" srcset="../img/airbnb-aerial-480.webp 480w, ../img/airbnb-aerial-800.webp 800w, ../img/airbnb-aerial-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Aerial view of house and pool"></div>
+    <div class="gallery-cell"><img src="../living-room-stove.avif" width="720" height="960" loading="lazy" decoding="async" alt="Open-plan living area at golden hour"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250409-190232782-1200.webp" srcset="../img/pxl-20250409-190232782-480.webp 480w, ../img/pxl-20250409-190232782-800.webp 800w, ../img/pxl-20250409-190232782-1200.webp 1200w, ../img/pxl-20250409-190232782-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Living room with wood stove"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20251203-133016307-1200.webp" srcset="../img/pxl-20251203-133016307-480.webp 480w, ../img/pxl-20251203-133016307-800.webp 800w, ../img/pxl-20251203-133016307-1200.webp 1200w, ../img/pxl-20251203-133016307-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Steel-frame windows to terrace and valley"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20251216-112250440-1200.webp" srcset="../img/pxl-20251216-112250440-480.webp 480w, ../img/pxl-20251216-112250440-800.webp 800w, ../img/pxl-20251216-112250440-1200.webp 1200w, ../img/pxl-20251216-112250440-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Garden and pool with valley views"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250627-165946938-1200.webp" srcset="../img/pxl-20250627-165946938-480.webp 480w, ../img/pxl-20250627-165946938-800.webp 800w, ../img/pxl-20250627-165946938-1200.webp 1200w, ../img/pxl-20250627-165946938-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho outdoor living area"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250320-175830160-1200.webp" srcset="../img/pxl-20250320-175830160-480.webp 480w, ../img/pxl-20250320-175830160-800.webp 800w, ../img/pxl-20250320-175830160-1200.webp 1200w, ../img/pxl-20250320-175830160-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho terrace with stone floor"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20231112-233014294-1200.webp" srcset="../img/pxl-20231112-233014294-480.webp 480w, ../img/pxl-20231112-233014294-800.webp 800w, ../img/pxl-20231112-233014294-1200.webp 1200w, ../img/pxl-20231112-233014294-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Interior at night — fireplace"></div>
+    <div class="gallery-cell"><img src="../img/still-life-1200.webp" srcset="../img/still-life-480.webp 480w, ../img/still-life-800.webp 800w, ../img/still-life-1200.webp 1200w, ../img/still-life-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Kitchen still life with valley view"></div>
+    <div class="gallery-cell"><img src="../img/img-20250605-wa0030-1200.webp" srcset="../img/img-20250605-wa0030-480.webp 480w, ../img/img-20250605-wa0030-800.webp 800w, ../img/img-20250605-wa0030-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Pool view through the pergola at golden hour"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250316-133446486-1200.webp" srcset="../img/pxl-20250316-133446486-480.webp 480w, ../img/pxl-20250316-133446486-800.webp 800w, ../img/pxl-20250316-133446486-1200.webp 1200w, ../img/pxl-20250316-133446486-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Pool edge with panoramic valley view"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250627-165851963-1200.webp" srcset="../img/pxl-20250627-165851963-480.webp 480w, ../img/pxl-20250627-165851963-800.webp 800w, ../img/pxl-20250627-165851963-1200.webp 1200w, ../img/pxl-20250627-165851963-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Outdoor rain shower on the terrace"></div>
+    <div class="gallery-cell"><img src="../img/tree-allee-1080.webp" srcset="../img/tree-allee-480.webp 480w, ../img/tree-allee-800.webp 800w, ../img/tree-allee-1080.webp 1080w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1080" height="1401" loading="lazy" decoding="async" alt="Tree-lined entrance road"></div>
   </div>
 </div>
 
 <!-- REVIEWS -->
 <div class="reviews-section reveal">
   <div class="reviews-inner">
-    <div class="section-label" style="color:rgba(255,255,255,0.35); margin-bottom:0;">Guest Reviews</div>
+    <div class="section-label en" style="color:rgba(255,255,255,0.65); margin-bottom:0;">Guest Reviews</div><div class="section-label es" style="color:rgba(255,255,255,0.65); margin-bottom:0;">Opiniones de huéspedes</div>
     <div class="reviews-grid">
       <div class="review-item">
         <p class="review-text">"The house is incredible — well designed with great taste. The outdoor shower by the pool has hot water, a beautiful detail. Privileged views of the sierras from almost every corner of the property."</p>
@@ -814,7 +817,7 @@ nav { animation: sunriseNav 70s linear infinite; }
 <!-- BOOK CTA -->
 <div id="book">
   <div class="book-section reveal">
-    <div class="section-label" style="text-align:center; margin-bottom:16px;" class="en">Reservations</div>
+    <div class="section-label en" style="text-align:center; margin-bottom:16px;">Reservations</div><div class="section-label es" style="text-align:center; margin-bottom:16px;">Reservas</div>
     <h2 class="en">Book your <em>stay</em></h2>
     <h2 class="es">Reservá tu <em>estadía</em></h2>
     <p class="en">Send us an email or message us on WhatsApp — we'll confirm availability and sort out the details directly.</p>
@@ -839,7 +842,7 @@ nav { animation: sunriseNav 70s linear infinite; }
     <div class="footer-copy">Barrio Paso de Piedra · Córdoba, Argentina</div>
   </div>
   <div style="border-top: 1px solid rgba(255,255,255,0.08); margin-top: 32px; padding-top: 24px; max-width: 1200px; margin-left: auto; margin-right: auto; display: flex; align-items: center; gap: 10px;">
-    <span style="font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.25);">Another unique stay</span>
+    <span style="font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.6);">Another unique stay</span>
     <span style="color: rgba(255,255,255,0.2); font-size: 10px;">→</span>
     <a href="https://postabariloche.com" target="_blank" style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='rgba(255,255,255,0.85)'" onmouseout="this.style.color='rgba(255,255,255,0.55)'">Posta Bariloche</a>
   </div>
@@ -855,6 +858,7 @@ nav { animation: sunriseNav 70s linear infinite; }
 <script>
   function setLang(lang) {
     document.body.classList.toggle('lang-es', lang === 'es');
+    document.documentElement.lang = lang;
     document.querySelectorAll('.lang-btn').forEach((b, i) => {
       b.classList.toggle('active', (i === 0 && lang === 'en') || (i === 1 && lang === 'es'));
     });
