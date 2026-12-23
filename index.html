@@ -17,6 +17,9 @@
 <meta name="description" content="A private hillside villa with pool and panoramic views over the Córdoba valley, Argentina. 4 guests · 3 night minimum.">
 
 <link rel="canonical" href="https://www.quintasierras.com/">
+<link rel="alternate" hreflang="en" href="https://www.quintasierras.com/">
+<link rel="alternate" hreflang="es" href="https://www.quintasierras.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://www.quintasierras.com/">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -80,18 +83,18 @@
 <meta property="og:url" content="https://www.quintasierras.com/">
 <meta property="og:title" content="Quinta Sierras — Private Villa · Córdoba Sierras, Argentina">
 <meta property="og:description" content="A secluded private villa with pool and panoramic valley views in the Sierras de Córdoba. 2 bedrooms · 4 guests · 3 night minimum.">
-<meta property="og:image" content="https://www.quintasierras.com/PXL_20250316_133446486.jpg">
-<meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="2133">
+<meta property="og:image" content="https://www.quintasierras.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 
 <!-- Twitter/X Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Quinta Sierras — Private Villa · Córdoba Sierras, Argentina">
 <meta name="twitter:description" content="A secluded private villa with pool and panoramic valley views in the Sierras de Córdoba.">
-<meta name="twitter:image" content="https://www.quintasierras.com/PXL_20250316_133446486.jpg">
+<meta name="twitter:image" content="https://www.quintasierras.com/img/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&amp;family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   --white: #ffffff;
@@ -127,7 +130,7 @@ nav {
 .nav-links a:hover { color: var(--black); }
 .nav-right { display: flex; gap: 14px; align-items: center; }
 .lang-toggle { display: flex; }
-.lang-btn { font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 10px; background: transparent; border: 1px solid var(--gray-light); cursor: pointer; color: var(--gray); transition: all 0.2s; }
+.lang-btn { text-decoration: none; font-family: var(--sans); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 10px; background: transparent; border: 1px solid var(--gray-light); cursor: pointer; color: var(--gray); transition: all 0.2s; }
 .lang-btn:first-child { border-right: none; border-radius: 2px 0 0 2px; }
 .lang-btn:last-child { border-radius: 0 2px 2px 0; }
 .lang-btn.active { background: var(--black); color: var(--white); border-color: var(--black); }
@@ -139,20 +142,19 @@ nav {
 .mobile-menu.open { display: block; }
 .mobile-menu a { display: block; font-family: var(--sans); font-size: 12px; padding: 11px 32px; text-decoration: none; color: var(--black); letter-spacing: 0.08em; text-transform: uppercase; }
 @media (max-width: 768px) { nav { padding: 0 24px; } .nav-links { display: none; } .hamburger { display: flex; } }
-@media (max-width: 480px) { .btn-book-nav { display: none; } }
 
 /* ── HERO ── */
-.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; padding-top: 60px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); height: 100vh; min-height: 620px; padding-top: 60px; }
 .hero-img { line-height: 0; overflow: hidden; }
 .hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .hero-overlay { display: none; }
-.hero-inner { display: flex; flex-direction: column; justify-content: flex-end; padding: 60px 40px 30% 56px; background: var(--white); position: relative; overflow: hidden; animation: sunriseBody 70s linear infinite; }
+.hero-inner { display: flex; flex-direction: column; justify-content: flex-end; padding: 60px 40px 88px 56px; background: var(--white); position: relative; overflow: hidden; animation: sunriseBody 70s linear infinite; }
 .hero-inner::before { content: ''; position: absolute; inset: 0; background: url('../img/olive-print.webp') center center / cover no-repeat; opacity: 0.13; pointer-events: none; }
 .hero-location { font-family: var(--sans); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gray-mid); margin-bottom: 20px; }
 .hero h1 { font-family: var(--logo); font-size: clamp(52px, 5.5vw, 90px); font-weight: 400; line-height: 0.92; letter-spacing: 0.04em; color: var(--black); }
 .hero h1 em { font-style: italic; }
 @media (max-width: 768px) {
-  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; min-height: 0; }
   .hero-img { max-height: 65vw; }
   .hero-img img { object-position: center 40%; }
   .hero-inner { padding: 40px 24px 48px; }
@@ -179,7 +181,7 @@ nav {
 .sidebar-cta { margin-top: 0; padding-top: 28px; border-top: 1px solid var(--gray-light); display: flex; flex-direction: column; gap: 10px; }
 .btn-black { display: block; text-align: center; font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 13px 24px; background: var(--black); color: var(--white); text-decoration: none; border-radius: 2px; transition: opacity 0.2s; }
 .btn-black:hover { opacity: 0.75; }
-.btn-outline { display: block; text-align: center; font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 24px; background: transparent; color: var(--black); border: 1px solid var(--gray-light); text-decoration: none; border-radius: 2px; transition: border-color 0.2s; }
+.btn-outline { display: block; text-align: center; font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 24px; background: transparent; color: var(--black); border: 1px solid rgba(17,17,16,0.45); text-decoration: none; border-radius: 2px; transition: border-color 0.2s; }
 .btn-outline:hover { border-color: var(--black); }
 
 /* ── IMAGES ── */
@@ -229,7 +231,7 @@ nav {
 @media (max-width: 600px) { .amenities-wrap { padding: 0 24px 64px; } }
 .amenities-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--gray-light); }
 @media (max-width: 640px) { .amenities-grid { grid-template-columns: 1fr 1fr; } }
-.amenity { padding: 15px 0; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 10px; }
+.amenity { padding: 15px 12px 15px 0; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 10px; }
 .amenity-icon { font-size: 15px; width: 22px; flex-shrink: 0; color: var(--gray-mid); }
 .amenity-text { font-family: var(--sans); font-size: 12px; color: var(--gray); }
 
@@ -283,7 +285,7 @@ nav {
 .reviews-section { background: var(--black); padding: 88px 0; }
 .reviews-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
 @media (max-width: 600px) { .reviews-inner { padding: 0 24px; } }
-.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 40px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 40px; }
 @media (max-width: 768px) { .reviews-grid { grid-template-columns: 1fr; gap: 2px; } }
 .review-item { padding: 32px; background: rgba(255,255,255,0.05); }
 .review-text { font-family: var(--sans); font-size: 14px; font-weight: 300; font-style: normal; color: rgba(255,255,255,0.82); line-height: 1.85; margin-bottom: 20px; }
@@ -298,7 +300,7 @@ nav {
 .book-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .btn-book-lg { font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 14px 36px; background: var(--black); color: var(--white); text-decoration: none; border-radius: 2px; transition: opacity 0.2s; }
 .btn-book-lg:hover { opacity: 0.75; }
-.btn-wa { font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 13px 28px; background: transparent; color: var(--black); border: 1px solid var(--gray-light); text-decoration: none; border-radius: 2px; transition: border-color 0.2s; }
+.btn-wa { font-family: var(--sans); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 13px 28px; background: transparent; color: var(--black); border: 1px solid rgba(17,17,16,0.45); text-decoration: none; border-radius: 2px; transition: border-color 0.2s; }
 .btn-wa:hover { border-color: var(--black); }
 
 /* ── FLOATING WHATSAPP BUTTON ── */
@@ -334,26 +336,15 @@ footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 48px 
 .footer-copy { font-family: var(--sans); font-size: 10px; color: rgba(255,255,255,0.6); }
 @media (max-width: 600px) { footer { padding: 36px 24px; } .footer-inner { flex-direction: column; align-items: flex-start; } }
 
-/* ── LANGUAGE ── */
-.es { display: none; }
-body.lang-es .en { display: none; }
-body.lang-es .es { display: revert; }
-body.lang-es .es.flex { display: flex; }
-body.lang-es .es.grid { display: grid; }
-body.lang-es .es.block { display: block; }
-body:not(.lang-es) .btn-book-nav.en { display: inline-block; }
-body.lang-es .btn-book-nav.es { display: inline-block; }
-body:not(.lang-es) .btn-book-nav.es { display: none; }
-body.lang-es .btn-book-nav.en { display: none; }
 @media (max-width: 480px) { nav { padding: 0 18px; } .nav-right { gap: 10px; } .btn-book-nav { padding: 8px 12px; letter-spacing: 0.06em; white-space: nowrap; } .lang-btn { padding: 5px 8px; } }
 
 /* ── SUNRISE BACKGROUND ── */
 @keyframes sunriseBody {
   0%   { background-color: #d8d2f0; }
   8%   { background-color: #cfc8ec; }
-  18%  { background-color: #f5c8a8; }
-  28%  { background-color: #ffc070; }
-  40%  { background-color: #ffd898; }
+  18%  { background-color: #f3d0b8; }
+  28%  { background-color: #fbd2a0; }
+  40%  { background-color: #fbdfb4; }
   52%  { background-color: #ffe8b8; }
   63%  { background-color: #fff4de; }
   73%  { background-color: #ffffff; }
@@ -364,9 +355,9 @@ body.lang-es .btn-book-nav.en { display: none; }
 @keyframes sunriseAlt {
   0%   { background-color: #cec8e8; }
   8%   { background-color: #c8c2e4; }
-  18%  { background-color: #efc0a0; }
-  28%  { background-color: #f8b868; }
-  40%  { background-color: #f8ce90; }
+  18%  { background-color: #ecc8b0; }
+  28%  { background-color: #f4c995; }
+  40%  { background-color: #f5d8ac; }
   52%  { background-color: #f9e0b0; }
   63%  { background-color: #faf0d8; }
   73%  { background-color: #f8f7f4; }
@@ -377,9 +368,9 @@ body.lang-es .btn-book-nav.en { display: none; }
 @keyframes sunriseNav {
   0%   { background: rgba(216,210,240,0.96); }
   8%   { background: rgba(208,202,236,0.96); }
-  18%  { background: rgba(245,200,168,0.96); }
-  28%  { background: rgba(255,192,112,0.96); }
-  40%  { background: rgba(255,216,152,0.96); }
+  18%  { background: rgba(243,208,184,0.96); }
+  28%  { background: rgba(251,210,160,0.96); }
+  40%  { background: rgba(251,223,180,0.96); }
   52%  { background: rgba(255,232,184,0.96); }
   63%  { background: rgba(255,244,222,0.96); }
   73%  { background: rgba(255,255,255,0.96); }
@@ -396,6 +387,19 @@ nav { animation: sunriseNav 70s linear infinite; }
 /* keep the parallax photos inside the page width */
 .two-up, .four-up, .rates-img { overflow: hidden; }
 
+/* ── ROOMS ── */
+.rooms-intro { padding-bottom: 64px; }
+.rooms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin-bottom: 96px; }
+.rooms-grid .wide { grid-column: span 2; }
+.rooms-grid > img { width: 100%; height: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+.rooms-grid .wide img { width: 100%; height: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; }
+@media (max-width: 768px) { .rooms-grid { grid-template-columns: 1fr; margin-bottom: 64px; } .rooms-grid .wide { grid-column: auto; } .rooms-grid > img { aspect-ratio: 1/1; } }
+.gallery-cell.wide { grid-column: span 2; }
+.gallery-grid .gallery-cell img { height: 100%; aspect-ratio: 3/4; object-fit: cover; }
+.gallery-grid .gallery-cell.wide img { aspect-ratio: 3/2; }
+@media (max-width: 960px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+.hero-tagline { font-family: var(--sans); font-size: 16px; font-weight: 300; line-height: 1.6; color: var(--black); margin-top: 24px; max-width: 380px; }
+
 /* ── REVEAL ── */
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.visible { opacity: 1; transform: none; }
@@ -408,41 +412,43 @@ nav { animation: sunriseNav 70s linear infinite; }
 <nav id="nav">
   <a href="#" class="nav-logo wordmark">Quinta <em>Sierras</em></a>
   <div class="nav-links">
-    <a href="#gallery" class="en">Gallery</a>
-    <a href="#gallery" class="es">Galería</a>
-    <a href="#rates" class="en">Rates</a>
-    <a href="#rates" class="es">Tarifas</a>
-    <a href="#location" class="en">Location</a>
-    <a href="#location" class="es">Ubicación</a>
+    <a href="#gallery">Gallery</a>
+    
+    <a href="#rates">Rates</a>
+    
+    <a href="#location">Location</a>
+    
   </div>
   <div class="nav-right">
     <div class="lang-toggle">
-      <button class="lang-btn active" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" onclick="setLang('es')">ES</button>
+      <a class="lang-btn active" href="/" hreflang="en" lang="en" aria-current="page">EN</a>
+      <a class="lang-btn" href="/es/" hreflang="es" lang="es">ES</a>
     </div>
-    <a href="#book" class="btn-book-nav en">Book Now</a>
-    <a href="#book" class="btn-book-nav es">Reservar</a>
+    <a href="#book" class="btn-book-nav">Book Now</a>
+    
   </div>
   <button class="hamburger" aria-label="Menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#gallery" onclick="closeMenu()" class="en">Gallery</a>
-  <a href="#gallery" onclick="closeMenu()" class="es">Galería</a>
-  <a href="#rates" onclick="closeMenu()" class="en">Rates</a>
-  <a href="#rates" onclick="closeMenu()" class="es">Tarifas</a>
-  <a href="#location" onclick="closeMenu()" class="en">Location</a>
-  <a href="#location" onclick="closeMenu()" class="es">Ubicación</a>
-  <a href="#book" onclick="closeMenu()" class="en">Book Now</a>
-  <a href="#book" onclick="closeMenu()" class="es">Reservar</a>
+  <a href="#gallery" onclick="closeMenu()">Gallery</a>
+  
+  <a href="#rates" onclick="closeMenu()">Rates</a>
+  
+  <a href="#location" onclick="closeMenu()">Location</a>
+  
+  <a href="#book" onclick="closeMenu()">Book Now</a>
+  
 </div>
 
 <!-- HERO -->
 <div class="hero">
   <div class="hero-inner">
     <div class="hero-location">Barrio Paso de Piedra · Córdoba, Argentina</div>
-    <h1 class="en wordmark">Quinta<br><em>Sierras</em></h1>
-    <h1 class="es wordmark">Quinta<br><em>Sierras</em></h1>
+    <h1 class="wordmark">Quinta<br><em>Sierras</em></h1>
+    
+    <p class="hero-tagline">Private villa with pool above the Córdoba valley. Up to 4 guests, from US$140 a night.</p>
+    
   </div>
   <div class="hero-img">
     <img src="../house-dusk.avif" width="720" height="960" fetchpriority="high" alt="Quinta Sierras at dusk — steel-frame windows glowing over the valley">
@@ -455,69 +461,65 @@ nav { animation: sunriseNav 70s linear infinite; }
 
     <!-- LEFT: editorial prose -->
     <div>
-      <div class="section-label en">The Property</div>
-      <div class="section-label es">La Propiedad</div>
-      <h2 class="section-title en">A private hillside retreat<br>above the <em>Córdoba plains</em></h2>
-      <h2 class="section-title es">Un refugio privado<br>sobre la <em>llanura cordobesa</em></h2>
-      <div class="body-serif en">
+      <div class="section-label">The Property</div>
+      
+      <h2 class="section-title">A private hillside retreat<br>above the <em>Córdoba plains</em></h2>
+      
+      <div class="body-serif">
         <p>A secluded private villa with pool in the Sierras de Córdoba. Panoramic valley views, sunrises, and star-filled skies. Located in a secure gated community with no visible neighbours and total privacy.</p>
         <p>Two bedrooms, two bathrooms — one with an antique clawfoot tub, another with an outdoor rain shower under the stars. A wood stove for cool evenings, a covered quincho for long Argentine dinners, and a pool perched above the valley.</p>
         <p>All highway connected: Carlos Paz in 20 minutes, Córdoba city and airport in 30, Alta Gracia and San Clemente in 40. Everything you need to arrive and relax.</p>
       </div>
-      <div class="body-serif es">
-        <p>Una villa privada y apartada con pileta en las Sierras de Córdoba. Vistas panorámicas al valle, amaneceres y cielos estrellados. Ubicada en un barrio privado cerrado sin vecinos a la vista, con total privacidad.</p>
-        <p>Dos dormitorios, dos baños — uno con bañadera antigua, otro con ducha exterior bajo las estrellas. Hogar a leña para las noches frescas, quincho techado para largas cenas argentinas, y una pileta suspendida sobre el valle.</p>
-        <p>Todo por autopista: Carlos Paz a 20 minutos, Córdoba ciudad y aeropuerto a 30, Alta Gracia y San Clemente a 40. Todo lo que necesitás para llegar y descansar.</p>
-      </div>
+      
     </div>
 
     <!-- RIGHT: specs sidebar -->
     <div class="specs-sidebar">
       <div class="spec-row">
-        <div class="spec-label en">Accommodation</div>
-        <div class="spec-label es">Tipo de Alojamiento</div>
-        <div class="spec-value en">Private villa with pool and valley views</div>
-        <div class="spec-value es">Villa privada con pileta</div>
+        <div class="spec-label">Accommodation</div>
+        
+        <div class="spec-value">Private villa with pool and valley views</div>
+        
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Guests</div>
-        <div class="spec-label es">Huéspedes</div>
+        <div class="spec-label">Guests</div>
+        
         <div class="spec-value">Up to 4</div>
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Bedrooms & Bathrooms</div>
-        <div class="spec-label es">Dormitorios y Baños</div>
-        <div class="spec-value en">2 bedrooms, 2 bathrooms</div>
-        <div class="spec-value es">2 dormitorios, 2 baños</div>
+        <div class="spec-label">Bedrooms &amp; Bathrooms</div>
+        
+        <div class="spec-value">2 bedrooms, 2 bathrooms</div>
+        
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Location</div>
-        <div class="spec-label es">Ubicación</div>
+        <div class="spec-label">Location</div>
+        
         <div class="spec-value">Barrio Paso de Piedra, Córdoba Sierras, Argentina</div>
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Setting</div>
-        <div class="spec-label es">Entorno</div>
-        <div class="spec-value en">Secluded hillside in a private gated community. No neighbours in sight, native forest, panoramic valley views.</div>
-        <div class="spec-value es">Ladera apartada en barrio privado. Sin vecinos a la vista, monte nativo, vistas panorámicas al valle.</div>
+        <div class="spec-label">Setting</div>
+        
+        <div class="spec-value">Secluded hillside in a private gated community. No neighbours in sight, native forest, panoramic valley views.</div>
+        
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Minimum Stay</div>
-        <div class="spec-label es">Estadía Mínima</div>
-        <div class="spec-value en">3 nights</div>
-        <div class="spec-value es">3 noches</div>
+        <div class="spec-label">Minimum Stay</div>
+        
+        <div class="spec-value">3 nights</div>
+        
       </div>
       <div class="spec-row">
-        <div class="spec-label en">Signature Feature</div>
-        <div class="spec-label es">Característica Principal</div>
-        <div class="spec-value en"><em>A private pool with open views down to the Córdoba valley — total privacy, swimwear optional.</em></div>
-        <div class="spec-value es"><em>Una pileta privada con vistas abiertas al valle de Córdoba — total privacidad, sin código de vestimenta.</em></div>
+        <div class="spec-label">Signature Feature</div>
+        
+        <div class="spec-value"><em>A private pool with open views down to the Córdoba valley, with total privacy.</em></div>
+        
       </div>
       <div class="sidebar-cta">
-        <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-black en" target="_blank">Email to Book</a>
-        <a href="mailto:quintasierras@gmail.com?subject=Consulta%20de%20Reserva%20-%20Quinta%20Sierras&body=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-black es" target="_blank">Escribinos</a>
-        <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-outline en" target="_blank">WhatsApp Us</a>
-        <a href="https://wa.me/543518749830?text=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-outline es" target="_blank">WhatsApp</a>
+        <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&amp;body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-black" target="_blank">Email to Book</a>
+        
+        <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-outline" target="_blank">WhatsApp Us</a>
+        
       </div>
     </div>
 
@@ -532,18 +534,15 @@ nav { animation: sunriseNav 70s linear infinite; }
 
 <!-- POOL EDITORIAL -->
 <div class="editorial reveal">
-  <div class="section-label en">The Pool</div>
-  <div class="section-label es">La Pileta</div>
-  <h2 class="section-title en">Swim above<br><em>the valley</em></h2>
-  <h2 class="section-title es">Nadar sobre<br><em>el valle</em></h2>
-  <div class="body-serif en">
+  <div class="section-label">The Pool</div>
+  
+  <h2 class="section-title">Swim above<br><em>the valley</em></h2>
+  
+  <div class="body-serif">
     <p>A private pool perched on the hillside with open views down to the valley and Córdoba city beyond. Automated filtration, surrounded by native garden.</p>
     <p>Fully enclosed, fully private. Swimwear optional.</p>
   </div>
-  <div class="body-serif es">
-    <p>Una pileta privada en la ladera con vistas abiertas al valle y la ciudad de Córdoba. Filtración automática, rodeada de monte nativo.</p>
-    <p>Totalmente privada y cerrada. Sin código de vestimenta.</p>
-  </div>
+  
 </div>
 
 <!-- POOL TWO-UP -->
@@ -559,113 +558,121 @@ nav { animation: sunriseNav 70s linear infinite; }
 
 <!-- PULL QUOTE -->
 <div class="pull-quote reveal">
-  <blockquote class="en">"The house is incredible — well designed with great taste. Privileged views of the sierras from almost every corner. The outdoor shower has hot water — a beautiful detail."</blockquote>
-  <blockquote class="es">"La casa es increíble — bien diseñada con mucho gusto. Vistas privilegiadas de las sierras desde casi cada rincón. La ducha exterior tiene agua caliente — un detalle hermoso."</blockquote>
+  <blockquote>"The house is incredible — well designed with great taste. Privileged views of the sierras from almost every corner. The outdoor shower has hot water — a beautiful detail."</blockquote>
+  
   <cite>Feli · Córdoba</cite>
 </div>
 
 
+<!-- ROOMS -->
+<div class="editorial reveal rooms-intro">
+  <div class="section-label">The Rooms</div>
+  
+  <h2 class="section-title">Wake up to<br><em>the garden</em></h2>
+  
+  <div class="body-serif"><p>The main bedroom has a king bed and tall steel windows that open towards the pool. The second has a double bed and its own small wood stove. Between them, an open kitchen and living room look out over the valley.</p></div>
+  
+</div>
+<div class="rooms-grid">
+  <img src="../img/airbnb-bedroom1-720.webp" srcset="../img/airbnb-bedroom1-480.webp 480w, ../img/airbnb-bedroom1-720.webp 720w" sizes="(max-width: 768px) 100vw, 34vw" width="720" height="960" loading="lazy" decoding="async" alt="Main bedroom with king bed and pool view">
+  <div class="wide"><img src="../img/agent-bedroom-fan-984.webp" srcset="../img/agent-bedroom-fan-480.webp 480w, ../img/agent-bedroom-fan-800.webp 800w, ../img/agent-bedroom-fan-984.webp 984w" sizes="(max-width: 768px) 100vw, 67vw" width="984" height="656" loading="lazy" decoding="async" alt="Second bedroom with double bed and wood stove"></div>
+  <div class="wide"><img src="../img/agent-kitchen-1200.webp" srcset="../img/agent-kitchen-480.webp 480w, ../img/agent-kitchen-800.webp 800w, ../img/agent-kitchen-1200.webp 1200w, ../img/agent-kitchen-1383.webp 1383w" sizes="(max-width: 768px) 100vw, 67vw" width="1383" height="922" loading="lazy" decoding="async" alt="Kitchen with wooden island and valley view"></div>
+  <img src="../img/airbnb-bathroom-720.webp" srcset="../img/airbnb-bathroom-480.webp 480w, ../img/airbnb-bathroom-720.webp 720w" sizes="(max-width: 768px) 100vw, 34vw" width="720" height="960" loading="lazy" decoding="async" alt="Bathroom with antique clawfoot bathtub">
+</div>
+
 <!-- AMENITIES -->
 <div class="amenities-wrap reveal">
-  <div class="section-label en">What's Included</div>
-  <div class="section-label es">Qué Incluye</div>
-  <h2 class="section-title en" style="margin-bottom:40px;">Everything you <em>need</em></h2>
-  <h2 class="section-title es" style="margin-bottom:40px;">Todo lo que <em>necesitás</em></h2>
+  <div class="section-label">What's Included</div>
+  
+  <h2 class="section-title" style="margin-bottom:40px;">Everything you <em>need</em></h2>
+  
   <div class="amenities-grid">
-    <div class="amenity"><span class="amenity-icon">≈</span><span class="amenity-text en">Private pool (auto-filtered)</span><span class="amenity-text es">Pileta privada (filtro automático)</span></div>
-    <div class="amenity"><span class="amenity-icon">⌂</span><span class="amenity-text en">Quincho with gas grill</span><span class="amenity-text es">Quincho con parrilla a gas</span></div>
-    <div class="amenity"><span class="amenity-icon">◉</span><span class="amenity-text en">Panoramic mountain views</span><span class="amenity-text es">Vistas panorámicas a las sierras</span></div>
-    <div class="amenity"><span class="amenity-icon">◻</span><span class="amenity-text en">Fully equipped kitchen</span><span class="amenity-text es">Cocina totalmente equipada</span></div>
-    <div class="amenity"><span class="amenity-icon">✦</span><span class="amenity-text en">Wi-Fi throughout</span><span class="amenity-text es">Wi-Fi en toda la casa</span></div>
-    <div class="amenity"><span class="amenity-icon">○</span><span class="amenity-text en">Solar hot water</span><span class="amenity-text es">Agua caliente solar</span></div>
-    <div class="amenity"><span class="amenity-icon">▷</span><span class="amenity-text en">Smart lighting (Google Home)</span><span class="amenity-text es">Luces inteligentes (Google Home)</span></div>
-    <div class="amenity"><span class="amenity-icon">⊡</span><span class="amenity-text en">Garage — 2 cars</span><span class="amenity-text es">Garaje para 2 autos</span></div>
-    <div class="amenity"><span class="amenity-icon">◈</span><span class="amenity-text en">Automated sprinkler system</span><span class="amenity-text es">Sistema de riego automático</span></div>
-    <div class="amenity"><span class="amenity-icon">☀</span><span class="amenity-text en">Fully private & enclosed</span><span class="amenity-text es">Totalmente privada y cercada</span></div>
-    <div class="amenity"><span class="amenity-icon">⌾</span><span class="amenity-text en">Native forest garden</span><span class="amenity-text es">Jardín de monte nativo</span></div>
-    <div class="amenity"><span class="amenity-icon">✔</span><span class="amenity-text en">Pets by arrangement</span><span class="amenity-text es">Mascotas con aviso previo</span></div>
+    <div class="amenity"><span class="amenity-icon">≈</span><span class="amenity-text">Private pool (auto-filtered)</span></div>
+    <div class="amenity"><span class="amenity-icon">⌂</span><span class="amenity-text">Quincho with gas grill</span></div>
+    <div class="amenity"><span class="amenity-icon">◉</span><span class="amenity-text">Panoramic mountain views</span></div>
+    <div class="amenity"><span class="amenity-icon">◻</span><span class="amenity-text">Fully equipped kitchen</span></div>
+    <div class="amenity"><span class="amenity-icon">✦</span><span class="amenity-text">Wi-Fi throughout</span></div>
+    <div class="amenity"><span class="amenity-icon">○</span><span class="amenity-text">Solar hot water</span></div>
+    <div class="amenity"><span class="amenity-icon">▷</span><span class="amenity-text">Smart lighting (Google Home)</span></div>
+    <div class="amenity"><span class="amenity-icon">⊡</span><span class="amenity-text">Garage — 2 cars</span></div>
+    <div class="amenity"><span class="amenity-icon">◈</span><span class="amenity-text">Wooden deck over the valley</span></div>
+    <div class="amenity"><span class="amenity-icon">☀</span><span class="amenity-text">Fully private &amp; enclosed</span></div>
+    <div class="amenity"><span class="amenity-icon">⌾</span><span class="amenity-text">Native forest garden</span></div>
+    <div class="amenity"><span class="amenity-icon">✔</span><span class="amenity-text">Pets by arrangement</span></div>
   </div>
 </div>
 
 <!-- FULL-WIDTH IMAGE -->
-<div class="img-scale-wrap"><img src="../img/pxl-20251216-112250440-1200.webp" srcset="../img/pxl-20251216-112250440-480.webp 480w, ../img/pxl-20251216-112250440-800.webp 800w, ../img/pxl-20251216-112250440-1200.webp 1200w, ../img/pxl-20251216-112250440-1600.webp 1600w" sizes="100vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Garden and pool with native forest and valley views" class="full-img-hero"></div>
+<div class="img-scale-wrap"><img src="../img/agent-pool-valley-1200.webp" srcset="../img/agent-pool-valley-480.webp 480w, ../img/agent-pool-valley-800.webp 800w, ../img/agent-pool-valley-1200.webp 1200w, ../img/agent-pool-valley-1440.webp 1440w" sizes="100vw" width="1440" height="810" loading="lazy" decoding="async" alt="The pool with the Córdoba valley beyond"></div>
 
 <!-- TIPS -->
 <div class="tips-section">
   <div class="tips-inner reveal">
     <div class="tips-header">
-      <div class="section-label en">Tips & Recommendations</div>
-      <div class="section-label es">Tips y Recomendaciones</div>
-      <h2 class="section-title en">Making the most<br>of <em>your stay</em></h2>
-      <h2 class="section-title es">Cómo aprovechar<br><em>tu estadía</em></h2>
+      <div class="section-label">Tips &amp; Recommendations</div>
+      
+      <h2 class="section-title">Making the most<br>of <em>your stay</em></h2>
+      
     </div>
     <div class="tips-grid">
       <div class="tip-item">
         <div class="tip-num">01 / 05</div>
         <div>
-          <div class="tip-title en">Getting There</div>
-          <div class="tip-title es">Cómo Llegar</div>
-          <p class="tip-body en">Córdoba Airport (COR) is 30 minutes by car — the easiest entry point. The property is reached via a scenic 10-minute road up from the highway. A car is recommended for exploring the area.</p>
-          <p class="tip-body es">El Aeropuerto de Córdoba (COR) está a 30 minutos en auto. La propiedad se llega por un pintoresco camino de 10 minutos desde la autopista. Se recomienda auto para explorar la zona.</p>
+          <div class="tip-title">Getting There</div>
+          
+          <p class="tip-body">Córdoba Airport (COR) is 30 minutes by car — the easiest entry point. The property is reached via a scenic 10-minute road up from the highway. A car is recommended for exploring the area.</p>
+          
         </div>
       </div>
       <div class="tip-item">
         <div class="tip-num">02 / 05</div>
         <div>
-          <div class="tip-title en">Best Time to Visit</div>
-          <div class="tip-title es">Mejor Época para Visitar</div>
-          <p class="tip-body en">Spring and autumn bring mild temperatures, lush greenery, and clear skies. Summer is pool season — warm days and cool starlit nights. Winter evenings are best enjoyed by the wood stove.</p>
-          <p class="tip-body es">La primavera y el otoño traen temperaturas suaves y cielos despejados. El verano es la temporada de pileta. Las noches de invierno se disfrutan mejor junto al hogar a leña.</p>
+          <div class="tip-title">Best Time to Visit</div>
+          
+          <p class="tip-body">Spring and autumn bring mild temperatures, lush greenery, and clear skies. Summer is pool season — warm days and cool starlit nights. Winter evenings are best enjoyed by the wood stove.</p>
+          
         </div>
       </div>
       <div class="tip-item">
         <div class="tip-num">03 / 05</div>
         <div>
-          <div class="tip-title en">What to Do</div>
-          <div class="tip-title es">Qué Hacer</div>
-          <p class="tip-body en">Swim, slow down, and watch the valley light change throughout the day. Day trips to Carlos Paz (20 min), Alta Gracia and its UNESCO Jesuit estancia (40 min), or the river spots at San Clemente (40 min) are all worth it.</p>
-          <p class="tip-body es">Nadá, desacelerá y contemplá cómo la luz cambia en el valle. Vale la pena visitar Carlos Paz (20 min), Alta Gracia (40 min), o los rincones del río en San Clemente (40 min).</p>
+          <div class="tip-title">What to Do</div>
+          
+          <p class="tip-body">Swim, slow down, and watch the valley light change throughout the day. Day trips to Carlos Paz (20 min), Alta Gracia and its UNESCO Jesuit estancia (40 min), or the river spots at San Clemente (40 min) are all worth it.</p>
+          
         </div>
       </div>
       <div class="tip-item">
         <div class="tip-num">04 / 05</div>
         <div>
-          <div class="tip-title en">What to Bring</div>
-          <div class="tip-title es">Qué Traer</div>
-          <p class="tip-body en">Layers for cool evenings, good olive oil and wine — the kitchen is fully equipped for serious cooking. Binoculars for the views. A playlist for the quincho. An open schedule.</p>
-          <p class="tip-body es">Ropa de abrigo para las noches frescas, buen aceite y vino — la cocina está equipada para cocinar en serio. Binoculares para las vistas. Una playlist para el quincho. Una agenda abierta.</p>
+          <div class="tip-title">What to Bring</div>
+          
+          <p class="tip-body">Layers for cool evenings, good olive oil and wine — the kitchen is fully equipped for serious cooking. Binoculars for the views. A playlist for the quincho. An open schedule.</p>
+          
         </div>
       </div>
       <div class="tip-item">
         <div class="tip-num">05 / 05</div>
         <div>
-          <div class="tip-title en">Staying at Quinta Sierras</div>
-          <div class="tip-title es">Hospedarse en Quinta Sierras</div>
-          <p class="tip-body en">This is a place to slow down completely. Cook together, watch the sunsets from the pool edge, listen to the birds in the morning, and let the landscape set the pace.</p>
-          <p class="tip-body es">Este es un lugar para desacelerar por completo. Cocinen juntos, miren los atardeceres desde la pileta, escuchen los pájaros y dejen que el paisaje marque el ritmo.</p>
+          <div class="tip-title">Staying at Quinta Sierras</div>
+          
+          <p class="tip-body">This is a place to slow down completely. Cook together, watch the sunsets from the pool edge, listen to the birds in the morning, and let the landscape set the pace.</p>
+          
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ROOMS STRIP -->
-<div class="four-up">
-  <img src="../img/airbnb-bedroom1-720.webp" srcset="../img/airbnb-bedroom1-480.webp 480w, ../img/airbnb-bedroom1-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bedroom 1 — king bed">
-  <img src="../img/airbnb-bedroom2-720.webp" srcset="../img/airbnb-bedroom2-480.webp 480w, ../img/airbnb-bedroom2-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bedroom 2 — double bed">
-  <img src="../img/airbnb-bathroom-720.webp" srcset="../img/airbnb-bathroom-480.webp 480w, ../img/airbnb-bathroom-720.webp 720w" sizes="(max-width: 640px) 50vw, 25vw" width="720" height="960" loading="lazy" decoding="async" alt="Bathroom with antique clawfoot bathtub">
-  <img src="../img/woodstove-1200.webp" srcset="../img/woodstove-480.webp 480w, ../img/woodstove-800.webp 800w, ../img/woodstove-1200.webp 1200w, ../img/woodstove-1600.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="2340" height="3466" loading="lazy" decoding="async" alt="Wood stove interior">
-</div>
-
 <!-- LOCATION / NEARBY -->
 <div class="nearby-section" id="location">
   <div class="reveal">
-    <div class="section-label en">Location</div>
-    <div class="section-label es">Ubicación</div>
-    <h2 class="section-title en">The <em>Córdoba Sierras</em></h2>
-    <h2 class="section-title es">Las <em>Sierras Cordobesas</em></h2>
-    <p class="body-serif en" style="max-width:640px;">Barrio Paso de Piedra is strategically positioned between the best of the Sierras — all connected by highway, with a scenic 10-minute road up to the property. Local butcher, wine & cheese shop, and a mercado are a few kilometres away.</p>
-    <p class="body-serif es" style="max-width:640px;">El Barrio Paso de Piedra está estratégicamente ubicado entre lo mejor de las Sierras — todo conectado por autopista, con solo 10 minutos de camino pintoresco hasta la propiedad. Carnicería, vinoteca y quesos y un mercado a pocos kilómetros.</p>
+    <div class="section-label">Location</div>
+    
+    <h2 class="section-title">The <em>Córdoba Sierras</em></h2>
+    
+    <p class="body-serif" style="max-width:640px;">Barrio Paso de Piedra is strategically positioned between the best of the Sierras — all connected by highway, with a scenic 10-minute road up to the property. Local butcher, wine &amp; cheese shop, and a mercado are a few kilometres away.</p>
+    
   </div>
   <div class="nearby-grid reveal">
     <div class="nearby-card">
@@ -673,33 +680,33 @@ nav { animation: sunriseNav 70s linear infinite; }
       <div class="nearby-num">01</div>
       <div class="nearby-dist">20 min</div>
       <div class="nearby-name">Carlos Paz</div>
-      <p class="nearby-desc en">The Sierra's most lively town — restaurants, lake, nightlife, and all services.</p>
-      <p class="nearby-desc es">La ciudad más animada de las Sierras — restaurantes, lago, vida nocturna y todos los servicios.</p>
+      <p class="nearby-desc">The Sierra's most lively town — restaurants, lake, nightlife, and all services.</p>
+      
     </div>
     <div class="nearby-card">
       <img src="../img/cordoba-argentine-800.webp" srcset="../img/cordoba-argentine-480.webp 480w, ../img/cordoba-argentine-800.webp 800w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="800" height="449" loading="lazy" decoding="async" alt="Córdoba city">
       <div class="nearby-num">02</div>
       <div class="nearby-dist">30 min</div>
-      <div class="nearby-name en">Córdoba City & Airport</div>
-      <div class="nearby-name es">Ciudad y Aeropuerto</div>
-      <p class="nearby-desc en">Argentina's second city — fine dining, museums, and the bohemian Barrio Güemes. International airport also 30 min.</p>
-      <p class="nearby-desc es">La segunda ciudad de Argentina — gastronomía, museos y el bohemio Barrio Güemes. Aeropuerto internacional también a 30 min.</p>
+      <div class="nearby-name">Córdoba City &amp; Airport</div>
+      
+      <p class="nearby-desc">Argentina's second city — fine dining, museums, and the bohemian Barrio Güemes. International airport also 30 min.</p>
+      
     </div>
     <div class="nearby-card">
       <img src="../img/alta-gracia-1140.webp" srcset="../img/alta-gracia-480.webp 480w, ../img/alta-gracia-800.webp 800w, ../img/alta-gracia-1140.webp 1140w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="1140" height="599" loading="lazy" decoding="async" alt="Alta Gracia Jesuit estancia">
       <div class="nearby-num">03</div>
       <div class="nearby-dist">40 min</div>
       <div class="nearby-name">Alta Gracia</div>
-      <p class="nearby-desc en">UNESCO World Heritage Jesuit estancia and one of Argentina's most beautiful colonial cities.</p>
-      <p class="nearby-desc es">Estancia jesuítica Patrimonio de la Humanidad UNESCO y una de las ciudades coloniales más bellas de Argentina.</p>
+      <p class="nearby-desc">UNESCO World Heritage Jesuit estancia and one of Argentina's most beautiful colonial cities.</p>
+      
     </div>
     <div class="nearby-card">
       <img src="../img/san-clemente-river-955.webp" srcset="../img/san-clemente-river-480.webp 480w, ../img/san-clemente-river-800.webp 800w, ../img/san-clemente-river-955.webp 955w" sizes="(max-width: 480px) 100vw, (max-width: 960px) 50vw, 300px" width="955" height="955" loading="lazy" decoding="async" alt="San Clemente river">
       <div class="nearby-num">04</div>
       <div class="nearby-dist">40 min</div>
       <div class="nearby-name">San Clemente</div>
-      <p class="nearby-desc en">Beautiful river spots over the other side of the sierra. Outstanding traditional empanadas at Amigos de San Clemente.</p>
-      <p class="nearby-desc es">Hermosos rincones del río al otro lado de la sierra. Empanadas tradicionales excelentes en Amigos de San Clemente.</p>
+      <p class="nearby-desc">Beautiful river spots over the other side of the sierra. Outstanding traditional empanadas at Amigos de San Clemente.</p>
+      
     </div>
   </div>
 </div>
@@ -708,22 +715,22 @@ nav { animation: sunriseNav 70s linear infinite; }
 <div id="rates" class="rates-section">
   <div class="rates-inner reveal">
     <div>
-      <div class="section-label en">Rates</div>
-      <div class="section-label es">Tarifas</div>
+      <div class="section-label">Rates</div>
+      
       <div class="rate-big">$140</div>
-      <div class="rate-sub en">per night from · USD · No hidden fees</div>
-      <div class="rate-sub es">por noche desde · USD · Sin costos ocultos</div>
-      <div class="rate-row"><span class="en">Low season</span><span class="es">Temporada baja</span><span>$140 / night</span></div>
-      <div class="rate-row"><span class="en">High season</span><span class="es">Temporada alta</span><span>$210 / night</span></div>
-      <div class="rate-row"><span class="en">Cleaning fee</span><span class="es">Limpieza</span><span>$60 / stay</span></div>
-      <div class="rate-row"><span class="en">Minimum stay</span><span class="es">Estadía mínima</span><span><span class="en">3 nights</span><span class="es">3 noches</span></span></div>
-      <div class="rate-row"><span class="en">Maximum guests</span><span class="es">Máximo de huéspedes</span><span>4</span></div>
-      <div class="rate-row"><span class="en">Monthly rate</span><span class="es">Tarifa mensual</span><span><span class="en">On request</span><span class="es">A consultar</span></span></div>
+      <div class="rate-sub">per night from · USD · No hidden fees</div>
+      
+      <div class="rate-row"><span>Low season</span><span><span>$140 / night</span></span></div>
+      <div class="rate-row"><span>High season</span><span><span>$210 / night</span></span></div>
+      <div class="rate-row"><span>Cleaning fee</span><span><span>$60 / stay</span></span></div>
+      <div class="rate-row"><span>Minimum stay</span><span><span>3 nights</span></span></div>
+      <div class="rate-row"><span>Maximum guests</span><span>4</span></div>
+      <div class="rate-row"><span>Monthly rate</span><span><span>On request</span></span></div>
       <div style="margin-top:32px; display:flex; gap:12px; flex-wrap:wrap;">
-        <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-book-lg en" target="_blank">Email to Book</a>
-        <a href="mailto:quintasierras@gmail.com?subject=Consulta%20de%20Reserva%20-%20Quinta%20Sierras&body=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-book-lg es" target="_blank">Escribinos</a>
-        <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-wa en" target="_blank">WhatsApp</a>
-        <a href="https://wa.me/543518749830?text=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-wa es" target="_blank">WhatsApp</a>
+        <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&amp;body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-book-lg" target="_blank">Email to Book</a>
+        
+        <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-wa" target="_blank">WhatsApp</a>
+        
       </div>
     </div>
     <div class="rates-img">
@@ -735,30 +742,30 @@ nav { animation: sunriseNav 70s linear infinite; }
 <!-- SERVICES -->
 <div class="services-section">
   <div class="services-inner reveal">
-    <div class="section-label en">During Your Stay</div>
-    <div class="section-label es">Durante Tu Estadía</div>
-    <h2 class="section-title en">Staff & <em>services</em></h2>
-    <h2 class="section-title es">Personal y <em>servicios</em></h2>
-    <p class="body-serif en" style="max-width:640px; margin-top:0;">A range of additional services can be arranged on request — not included in the rate. Dedicated staff are on call and happy to help organise whatever you need before or during your stay.</p>
-    <p class="body-serif es" style="max-width:640px; margin-top:0;">Una variedad de servicios adicionales puede coordinarse a pedido — no incluidos en la tarifa. Personal dedicado disponible para ayudarte a organizar lo que necesites antes o durante tu estadía.</p>
+    <div class="section-label">During Your Stay</div>
+    
+    <h2 class="section-title">Staff &amp; <em>services</em></h2>
+    
+    <p class="body-serif" style="max-width:640px; margin-top:0;">A range of additional services can be arranged on request — not included in the rate. Dedicated staff are on call and happy to help organise whatever you need before or during your stay.</p>
+    
     <div class="services-grid">
       <div class="service-item">
-        <div class="service-title en">Cleaning & Pool</div>
-        <div class="service-title es">Limpieza y Pileta</div>
-        <p class="service-desc en">Full housekeeping and pool maintenance available daily, arranged around your schedule.</p>
-        <p class="service-desc es">Limpieza completa y mantenimiento de pileta disponibles diariamente, según tu horario.</p>
+        <div class="service-title">Cleaning &amp; Pool</div>
+        
+        <p class="service-desc">Full housekeeping and pool maintenance available daily, arranged around your schedule.</p>
+        
       </div>
       <div class="service-item">
-        <div class="service-title en">Private Cook</div>
-        <div class="service-title es">Cocinero Privado</div>
-        <p class="service-desc en">A private cook can be arranged for special meals or full catering throughout your stay.</p>
-        <p class="service-desc es">Cocinero privado para comidas especiales o catering completo durante tu estadía.</p>
+        <div class="service-title">Private Cook</div>
+        
+        <p class="service-desc">A private cook can be arranged for special meals or full catering throughout your stay.</p>
+        
       </div>
       <div class="service-item">
-        <div class="service-title en">Chauffeur</div>
-        <div class="service-title es">Chofer</div>
-        <p class="service-desc en">Airport transfers and day trips to the Sierras, Carlos Paz, Alta Gracia and beyond.</p>
-        <p class="service-desc es">Traslados al aeropuerto y excursiones a las Sierras, Carlos Paz, Alta Gracia y más.</p>
+        <div class="service-title">Chauffeur</div>
+        
+        <p class="service-desc">Airport transfers and day trips to the Sierras, Carlos Paz, Alta Gracia and beyond.</p>
+        
       </div>
     </div>
   </div>
@@ -767,46 +774,40 @@ nav { animation: sunriseNav 70s linear infinite; }
 <!-- GALLERY -->
 <div id="gallery">
   <div class="gallery-header reveal">
-    <div class="section-label en">Gallery</div>
-    <div class="section-label es">Galería</div>
-    <h2 class="section-title en">The <em>spaces</em></h2>
-    <h2 class="section-title es">Los <em>espacios</em></h2>
+    <div class="section-label">Gallery</div>
+    
+    <h2 class="section-title">The <em>spaces</em></h2>
+    
   </div>
   <div class="gallery-grid">
-    <div class="gallery-cell"><img src="../house-dusk.avif" width="720" height="960" loading="lazy" decoding="async" alt="House at dusk — glowing steel-frame windows"></div>
-    <div class="gallery-cell"><img src="../img/house-exterior-1200.webp" srcset="../img/house-exterior-480.webp 480w, ../img/house-exterior-800.webp 800w, ../img/house-exterior-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="House and pool exterior"></div>
-    <div class="gallery-cell"><img src="../img/house-overview-1200.webp" srcset="../img/house-overview-480.webp 480w, ../img/house-overview-800.webp 800w, ../img/house-overview-1200.webp 1200w, ../img/house-overview-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="House, pool and valley view"></div>
-    <div class="gallery-cell"><img src="../img/airbnb-aerial-1200.webp" srcset="../img/airbnb-aerial-480.webp 480w, ../img/airbnb-aerial-800.webp 800w, ../img/airbnb-aerial-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Aerial view of house and pool"></div>
-    <div class="gallery-cell"><img src="../living-room-stove.avif" width="720" height="960" loading="lazy" decoding="async" alt="Open-plan living area at golden hour"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20250409-190232782-1200.webp" srcset="../img/pxl-20250409-190232782-480.webp 480w, ../img/pxl-20250409-190232782-800.webp 800w, ../img/pxl-20250409-190232782-1200.webp 1200w, ../img/pxl-20250409-190232782-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Living room with wood stove"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20251203-133016307-1200.webp" srcset="../img/pxl-20251203-133016307-480.webp 480w, ../img/pxl-20251203-133016307-800.webp 800w, ../img/pxl-20251203-133016307-1200.webp 1200w, ../img/pxl-20251203-133016307-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Steel-frame windows to terrace and valley"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20251216-112250440-1200.webp" srcset="../img/pxl-20251216-112250440-480.webp 480w, ../img/pxl-20251216-112250440-800.webp 800w, ../img/pxl-20251216-112250440-1200.webp 1200w, ../img/pxl-20251216-112250440-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Garden and pool with valley views"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20250627-165946938-1200.webp" srcset="../img/pxl-20250627-165946938-480.webp 480w, ../img/pxl-20250627-165946938-800.webp 800w, ../img/pxl-20250627-165946938-1200.webp 1200w, ../img/pxl-20250627-165946938-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho outdoor living area"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20250320-175830160-1200.webp" srcset="../img/pxl-20250320-175830160-480.webp 480w, ../img/pxl-20250320-175830160-800.webp 800w, ../img/pxl-20250320-175830160-1200.webp 1200w, ../img/pxl-20250320-175830160-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho terrace with stone floor"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20231112-233014294-1200.webp" srcset="../img/pxl-20231112-233014294-480.webp 480w, ../img/pxl-20231112-233014294-800.webp 800w, ../img/pxl-20231112-233014294-1200.webp 1200w, ../img/pxl-20231112-233014294-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Interior at night — fireplace"></div>
-    <div class="gallery-cell"><img src="../img/still-life-1200.webp" srcset="../img/still-life-480.webp 480w, ../img/still-life-800.webp 800w, ../img/still-life-1200.webp 1200w, ../img/still-life-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Kitchen still life with valley view"></div>
-    <div class="gallery-cell"><img src="../img/img-20250605-wa0030-1200.webp" srcset="../img/img-20250605-wa0030-480.webp 480w, ../img/img-20250605-wa0030-800.webp 800w, ../img/img-20250605-wa0030-1200.webp 1200w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Pool view through the pergola at golden hour"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20250316-133446486-1200.webp" srcset="../img/pxl-20250316-133446486-480.webp 480w, ../img/pxl-20250316-133446486-800.webp 800w, ../img/pxl-20250316-133446486-1200.webp 1200w, ../img/pxl-20250316-133446486-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Pool edge with panoramic valley view"></div>
-    <div class="gallery-cell"><img src="../img/pxl-20250627-165851963-1200.webp" srcset="../img/pxl-20250627-165851963-480.webp 480w, ../img/pxl-20250627-165851963-800.webp 800w, ../img/pxl-20250627-165851963-1200.webp 1200w, ../img/pxl-20250627-165851963-1600.webp 1600w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Outdoor rain shower on the terrace"></div>
-    <div class="gallery-cell"><img src="../img/tree-allee-1080.webp" srcset="../img/tree-allee-480.webp 480w, ../img/tree-allee-800.webp 800w, ../img/tree-allee-1080.webp 1080w" sizes="(max-width: 640px) 50vw, (max-width: 960px) 33vw, 25vw" width="1080" height="1401" loading="lazy" decoding="async" alt="Tree-lined entrance road"></div>
+    <div class="gallery-cell wide"><img src="../img/agent-living-940.webp" srcset="../img/agent-living-480.webp 480w, ../img/agent-living-800.webp 800w, ../img/agent-living-940.webp 940w" sizes="(max-width: 960px) 100vw, 50vw" width="940" height="627" loading="lazy" decoding="async" alt="Living room with wall of windows and wood stove"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250409-190232782-1200.webp" srcset="../img/pxl-20250409-190232782-480.webp 480w, ../img/pxl-20250409-190232782-800.webp 800w, ../img/pxl-20250409-190232782-1200.webp 1200w, ../img/pxl-20250409-190232782-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Living room and kitchen around the wood stove"></div>
+    <div class="gallery-cell"><img src="../img/still-life-1200.webp" srcset="../img/still-life-480.webp 480w, ../img/still-life-800.webp 800w, ../img/still-life-1200.webp 1200w, ../img/still-life-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Fruit bowl by the kitchen window"></div>
+    <div class="gallery-cell"><img src="../img/airbnb-aerial-1200.webp" srcset="../img/airbnb-aerial-480.webp 480w, ../img/airbnb-aerial-800.webp 800w, ../img/airbnb-aerial-1200.webp 1200w" sizes="(max-width: 960px) 50vw, 25vw" width="1200" height="1600" loading="lazy" decoding="async" alt="Garden and pool from above"></div>
+    <div class="gallery-cell"><img src="../img/tree-allee-1080.webp" srcset="../img/tree-allee-480.webp 480w, ../img/tree-allee-800.webp 800w, ../img/tree-allee-1080.webp 1080w" sizes="(max-width: 960px) 50vw, 25vw" width="1080" height="1401" loading="lazy" decoding="async" alt="Tree-lined entrance road"></div>
+    <div class="gallery-cell wide"><img src="../img/agent-deck-1200.webp" srcset="../img/agent-deck-480.webp 480w, ../img/agent-deck-800.webp 800w, ../img/agent-deck-1200.webp 1200w, ../img/agent-deck-1600.webp 1600w, ../img/agent-deck-1620.webp 1620w" sizes="(max-width: 960px) 100vw, 50vw" width="1620" height="1080" loading="lazy" decoding="async" alt="Wooden deck overlooking the valley"></div>
+    <div class="gallery-cell wide"><img src="../img/agent-bedroom-net-1122.webp" srcset="../img/agent-bedroom-net-480.webp 480w, ../img/agent-bedroom-net-800.webp 800w, ../img/agent-bedroom-net-1122.webp 1122w" sizes="(max-width: 960px) 100vw, 50vw" width="1122" height="748" loading="lazy" decoding="async" alt="Main bedroom with desk and canopy net"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20231112-233014294-1200.webp" srcset="../img/pxl-20231112-233014294-480.webp 480w, ../img/pxl-20231112-233014294-800.webp 800w, ../img/pxl-20231112-233014294-1200.webp 1200w, ../img/pxl-20231112-233014294-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Living room at night"></div>
+    <div class="gallery-cell"><img src="../img/woodstove-1200.webp" srcset="../img/woodstove-480.webp 480w, ../img/woodstove-800.webp 800w, ../img/woodstove-1200.webp 1200w, ../img/woodstove-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="2340" height="3466" loading="lazy" decoding="async" alt="Wood stove with fire lit"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250627-165946938-1200.webp" srcset="../img/pxl-20250627-165946938-480.webp 480w, ../img/pxl-20250627-165946938-800.webp 800w, ../img/pxl-20250627-165946938-1200.webp 1200w, ../img/pxl-20250627-165946938-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho with outdoor dining table"></div>
+    <div class="gallery-cell"><img src="../img/pxl-20250320-175830160-1200.webp" srcset="../img/pxl-20250320-175830160-480.webp 480w, ../img/pxl-20250320-175830160-800.webp 800w, ../img/pxl-20250320-175830160-1200.webp 1200w, ../img/pxl-20250320-175830160-1600.webp 1600w" sizes="(max-width: 960px) 50vw, 25vw" width="1600" height="2133" loading="lazy" decoding="async" alt="Quincho terrace with stone floor"></div>
+    <div class="gallery-cell wide"><img src="../img/agent-terrace-1116.webp" srcset="../img/agent-terrace-480.webp 480w, ../img/agent-terrace-800.webp 800w, ../img/agent-terrace-1116.webp 1116w" sizes="(max-width: 960px) 100vw, 50vw" width="1116" height="744" loading="lazy" decoding="async" alt="Brick terrace opening to the garden and pool"></div>
   </div>
 </div>
 
 <!-- REVIEWS -->
 <div class="reviews-section reveal">
   <div class="reviews-inner">
-    <div class="section-label en" style="color:rgba(255,255,255,0.65); margin-bottom:0;">Guest Reviews</div><div class="section-label es" style="color:rgba(255,255,255,0.65); margin-bottom:0;">Opiniones de huéspedes</div>
+    <div class="section-label" style="color:rgba(255,255,255,0.65); margin-bottom:0;">Guest Reviews</div>
     <div class="reviews-grid">
       <div class="review-item">
-        <p class="review-text">"The house is incredible — well designed with great taste. The outdoor shower by the pool has hot water, a beautiful detail. Privileged views of the sierras from almost every corner of the property."</p>
-        <div class="review-author">Feli · Córdoba</div>
-      </div>
-      <div class="review-item">
         <p class="review-text">"A great host — attentive to all our needs and recommended great places to visit. The house is incredible, has everything you need for relaxing days by the pool and a fully equipped kitchen."</p>
+        
         <div class="review-author">Fiorella · Argentina</div>
       </div>
       <div class="review-item">
         <p class="review-text">"Four beautiful days here. Lovely views and beautiful sunrises. The house is decorated with great taste — without a doubt recommended for a few days of rest."</p>
+        
         <div class="review-author">Victoria · Argentina</div>
       </div>
     </div>
@@ -817,16 +818,16 @@ nav { animation: sunriseNav 70s linear infinite; }
 <!-- BOOK CTA -->
 <div id="book">
   <div class="book-section reveal">
-    <div class="section-label en" style="text-align:center; margin-bottom:16px;">Reservations</div><div class="section-label es" style="text-align:center; margin-bottom:16px;">Reservas</div>
-    <h2 class="en">Book your <em>stay</em></h2>
-    <h2 class="es">Reservá tu <em>estadía</em></h2>
-    <p class="en">Send us an email or message us on WhatsApp — we'll confirm availability and sort out the details directly.</p>
-    <p class="es">Mandanos un email o escribinos por WhatsApp — confirmamos disponibilidad y coordinamos todo directamente.</p>
+    <div class="section-label" style="text-align:center; margin-bottom:16px;">Reservations</div>
+    <h2>Book your <em>stay</em></h2>
+    
+    <p>Send us an email or message us on WhatsApp — we'll confirm availability and sort out the details directly.</p>
+    
     <div class="book-actions">
-      <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-book-lg en" target="_blank">Email to Book</a>
-      <a href="mailto:quintasierras@gmail.com?subject=Consulta%20de%20Reserva%20-%20Quinta%20Sierras&body=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-book-lg es" target="_blank">Escribinos</a>
-      <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-wa en" target="_blank">WhatsApp Us</a>
-      <a href="https://wa.me/543518749830?text=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="btn-wa es" target="_blank">WhatsApp</a>
+      <a href="mailto:quintasierras@gmail.com?subject=Booking%20Inquiry%20-%20Quinta%20Sierras&amp;body=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-book-lg" target="_blank">Email to Book</a>
+      
+      <a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="btn-wa" target="_blank">WhatsApp Us</a>
+      
     </div>
   </div>
 </div>
@@ -848,21 +849,12 @@ nav { animation: sunriseNav 70s linear infinite; }
   </div>
 </footer>
 
-<a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="wa-float en" target="_blank" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 3C9.376 3 4 8.373 4 15c0 2.34.65 4.527 1.78 6.392L4 29l7.81-1.74A11.93 11.93 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.21-4.633 1.032 1.05-4.516-.232-.367A9.74 9.74 0 0 1 5.2 15c0-5.96 4.845-10.8 10.804-10.8C21.96 4.2 26.8 9.04 26.8 15S21.96 24.8 16.004 24.8zm5.62-7.34c-.307-.154-1.816-.896-2.097-.998-.281-.103-.486-.154-.69.154-.205.307-.792.997-.972 1.202-.179.205-.358.23-.665.077-.307-.154-1.295-.477-2.467-1.523-.912-.813-1.527-1.817-1.706-2.124-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.179.205-.307.307-.512.103-.205.051-.384-.026-.538-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01a1.13 1.13 0 0 0-.818.384c-.281.307-1.073 1.05-1.073 2.56s1.099 2.97 1.252 3.175c.154.205 2.163 3.303 5.24 4.632.732.316 1.303.505 1.748.646.734.233 1.402.2 1.93.121.589-.088 1.816-.742 2.072-1.46.256-.717.256-1.331.179-1.46-.077-.128-.282-.205-.589-.358z"/></svg>
-</a>
-<a href="https://wa.me/543518749830?text=Hola%2C%20estoy%20interesado%2Fa%20en%20reservar%20Quinta%20Sierras." class="wa-float es flex" target="_blank" aria-label="Chatear por WhatsApp">
-  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 3C9.376 3 4 8.373 4 15c0 2.34.65 4.527 1.78 6.392L4 29l7.81-1.74A11.93 11.93 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.21-4.633 1.032 1.05-4.516-.232-.367A9.74 9.74 0 0 1 5.2 15c0-5.96 4.845-10.8 10.804-10.8C21.96 4.2 26.8 9.04 26.8 15S21.96 24.8 16.004 24.8zm5.62-7.34c-.307-.154-1.816-.896-2.097-.998-.281-.103-.486-.154-.69.154-.205.307-.792.997-.972 1.202-.179.205-.358.23-.665.077-.307-.154-1.295-.477-2.467-1.523-.912-.813-1.527-1.817-1.706-2.124-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.179.205-.307.307-.512.103-.205.051-.384-.026-.538-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01a1.13 1.13 0 0 0-.818.384c-.281.307-1.073 1.05-1.073 2.56s1.099 2.97 1.252 3.175c.154.205 2.163 3.303 5.24 4.632.732.316 1.303.505 1.748.646.734.233 1.402.2 1.93.121.589-.088 1.816-.742 2.072-1.46.256-.717.256-1.331.179-1.46-.077-.128-.282-.205-.589-.358z"/></svg>
+<a href="https://wa.me/543518749830?text=Hello%2C%20I'm%20interested%20in%20booking%20Quinta%20Sierras." class="wa-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 3C9.376 3 4 8.373 4 15c0 2.34.65 4.527 1.78 6.392L4 29l7.81-1.74A11.93 11.93 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3zm0 21.8a9.76 9.76 0 0 1-4.98-1.36l-.357-.21-4.633 1.032 1.05-4.516-.232-.367A9.74 9.74 0 0 1 5.2 15c0-5.96 4.845-10.8 10.804-10.8C21.96 4.2 26.8 9.04 26.8 15S21.96 24.8 16.004 24.8zm5.62-7.34c-.307-.154-1.816-.896-2.097-.998-.281-.103-.486-.154-.69.154-.205.307-.792.997-.972 1.202-.179.205-.358.23-.665.077-.307-.154-1.295-.477-2.467-1.523-.912-.813-1.527-1.817-1.706-2.124-.179-.307-.019-.473.135-.626.138-.138.307-.358.46-.537.154-.179.205-.307.307-.512.103-.205.051-.384-.026-.538-.077-.154-.69-1.663-.945-2.278-.249-.598-.502-.517-.69-.527l-.588-.01a1.13 1.13 0 0 0-.818.384c-.281.307-1.073 1.05-1.073 2.56s1.099 2.97 1.252 3.175c.154.205 2.163 3.303 5.24 4.632.732.316 1.303.505 1.748.646.734.233 1.402.2 1.93.121.589-.088 1.816-.742 2.072-1.46.256-.717.256-1.331.179-1.46-.077-.128-.282-.205-.589-.358z"></path></svg>
 </a>
 
+
 <script>
-  function setLang(lang) {
-    document.body.classList.toggle('lang-es', lang === 'es');
-    document.documentElement.lang = lang;
-    document.querySelectorAll('.lang-btn').forEach((b, i) => {
-      b.classList.toggle('active', (i === 0 && lang === 'en') || (i === 1 && lang === 'es'));
-    });
-  }
   window.addEventListener('scroll', () => {
     document.getElementById('nav').style.boxShadow =
       window.scrollY > 40 ? '0 2px 20px rgba(0,0,0,0.07)' : 'none';
@@ -927,7 +919,7 @@ nav { animation: sunriseNav 70s linear infinite; }
   window.QS_CHAT_CONFIG = {
     property: "quinta-sierras",
     endpoint: "https://quinta-sierras-concierge.garrettnelso.workers.dev",
-    lang: document.body.classList.contains('lang-es') ? 'es' : 'en',
+    lang: 'en',
     accent: "#111110"
   };
 </script>

@@ -43,7 +43,7 @@
       greeting: 'Hola! Soy el asistente virtual del anfitrión. Preguntame sobre la propiedad, comodidades, disponibilidad o tarifas — voy a ayudarte en lo que pueda, y el anfitrión te va a responder lo que no pueda contestar.',
       error: 'Hubo un problema al contactar al asistente. Probá de nuevo o escribinos directamente por WhatsApp.',
       disabled: 'El asistente de chat todavía no está configurado — escribinos por WhatsApp o email.',
-      fab: 'Pregúntanos lo que quieras'
+      fab: 'Preguntanos lo que quieras'
     }
   };
   var T = STRINGS[LANG] || STRINGS.en;
