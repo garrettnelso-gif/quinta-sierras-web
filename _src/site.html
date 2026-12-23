@@ -266,7 +266,8 @@ nav {
 @media (max-width: 600px) { .rates-inner { padding: 56px 24px; } }
 .rate-big { font-family: var(--sans); font-size: 80px; font-weight: 200; line-height: 1; letter-spacing: -0.03em; }
 .rate-sub { font-family: var(--sans); font-size: 12px; letter-spacing: 0.06em; color: var(--gray-mid); margin-top: 6px; margin-bottom: 32px; }
-.rate-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--gray-light); }
+.rate-row { display: flex; justify-content: space-between; gap: 24px; padding: 12px 0; border-bottom: 1px solid var(--gray-light); }
+.rate-row > span:last-child { white-space: nowrap; }
 .rate-row span { font-family: var(--sans); font-size: 13px; font-weight: 300; color: var(--gray); }
 .rates-img img { width: 100%; height: auto; display: block; }
 
@@ -671,8 +672,8 @@ nav { animation: sunriseNav 70s linear infinite; }
         <div>
           <div class="tip-title en">Staying at Quinta Sierras</div>
           <div class="tip-title es">Hospedarse en Quinta Sierras</div>
-          <p class="tip-body en">This is a place to slow down completely. Cook together, watch the sunsets from the pool edge, listen to the birds in the morning, and let the landscape set the pace.</p>
-          <p class="tip-body es">Este es un lugar para desacelerar por completo. Cocinen juntos, miren los atardeceres desde la pileta, escuchen los pájaros y dejen que el paisaje marque el ritmo.</p>
+          <p class="tip-body en">This is a place to slow down completely. Cook together, watch the sunrise from the pool edge, listen to the birds, and let the landscape set the pace.</p>
+          <p class="tip-body es">Este es un lugar para desacelerar por completo. Cocinen juntos, miren el amanecer desde la pileta, escuchen los pájaros y dejen que el paisaje marque el ritmo.</p>
         </div>
       </div>
     </div>
@@ -735,8 +736,9 @@ nav { animation: sunriseNav 70s linear infinite; }
       <div class="rate-big">$140</div>
       <div class="rate-sub en">per night from · USD · No hidden fees</div>
       <div class="rate-sub es">por noche desde · USD · Sin costos ocultos</div>
-      <div class="rate-row"><span class="en">Low season</span><span class="es">Temporada baja</span><span><span class="en">$140 / night</span><span class="es">$140 / noche</span></span></div>
-      <div class="rate-row"><span class="en">High season</span><span class="es">Temporada alta</span><span><span class="en">$210 / night</span><span class="es">$210 / noche</span></span></div>
+      <div class="rate-row"><span class="en">April to November</span><span class="es">Abril a noviembre</span><span><span class="en">$140 / night</span><span class="es">$140 / noche</span></span></div>
+      <div class="rate-row"><span class="en">March</span><span class="es">Marzo</span><span><span class="en">$168 / night</span><span class="es">$168 / noche</span></span></div>
+      <div class="rate-row"><span class="en">December to February, holidays and long weekends</span><span class="es">Diciembre a febrero, feriados y fines de semana largos</span><span><span class="en">$210 / night</span><span class="es">$210 / noche</span></span></div>
       <div class="rate-row"><span class="en">Cleaning fee</span><span class="es">Limpieza</span><span><span class="en">$60 / stay</span><span class="es">$60 / estadía</span></span></div>
       <div class="rate-row"><span class="en">Minimum stay</span><span class="es">Estadía mínima</span><span><span class="en">3 nights</span><span class="es">3 noches</span></span></div>
       <div class="rate-row"><span class="en">Maximum guests</span><span class="es">Máximo de huéspedes</span><span>4</span></div>
